@@ -1,0 +1,12 @@
+{
+  "name": "rithvik-agent-skills",
+  "description": "Rithvik's public agent skills",
+  "owner": { "name": "Rithvik-katakamm" },
+  "plugins": [
+    {
+      "name": "layered-docs",
+      "source": "./layered-docs",
+      "description": "Document a codebase by layer and component"
+    }
+  ]
+}
