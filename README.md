@@ -16,3 +16,7 @@ In Claude Code, install it as a plugin:
 Or copy the folder into `~/.claude/skills/` (every project) or a project's `.claude/skills/`.
 
 I wrote these for myself, so they call the reader "Rithvik" and "he". Put your own name there.
+
+## License
+
+[MIT](LICENSE). You can use, change and share these skills if you keep the notice.
